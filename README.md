@@ -8,7 +8,7 @@
 
 *Course Work Links:*
 
-1. [A1 README.md](a1/README.md "My A1 README.md file")
+1. [A1 README.md](A1/README.md "My A1 README.md file")
 - Install something
 - Install something
 
