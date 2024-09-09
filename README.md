@@ -1,10 +1,10 @@
 > **NOTE:** This README.md file should be placed at the **root of each of your main directory.**
 
-# Class number and name
+# LIS4381 - Mobile Web Apllication Developent 
 
-## Your name
+## Jose Mon
 
-### Class Number Requirements:
+### LIS4381 Requirements:
 
 *Course Work Links:*
 
