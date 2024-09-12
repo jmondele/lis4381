@@ -43,7 +43,7 @@ three parts
 #### Assignment Screenshots:
 
 *Screenshot of AMPPS running http://localhost/phpinfo.php:
-(img/amppsc.png)
+![AMPP Installation Screenshot](img/amppsc.png)
 
 
 *Screenshot of running java Hello*:
