@@ -3,25 +3,29 @@
 >Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
 >
 
-# Course Title
+# LIS4381
 
-## Your Name
+## JOSE MON
 
-### Assignment # Requirements:
+### Assignment 1 Requirements:
 
-*Sub-Heading:*
+three parts 
 
-1. Ordered-list items
-2.
-3.
+1. Distributed Version Control with Git and Bitbucket
+2. Installations
+3. Chapter Questions (chs 1,2)
 
 #### README.md file should include the following items:
 
-* Bullet-list items
-*
-*
-*
-
+* Screenshot of AMPPS Installation
+* creenshot of runnig java hello
+* screenshot of running android studio - My first App
+* screenshot of AMPPS Installation
+* Git commands with descriptions:
+* Bitbucket repo links
+     a)Assigment
+	 b)Tutorials 
+	 
 > This is a blockquote.
 >
 > This is the second paragraph in the blockquote.
@@ -40,7 +44,7 @@
 
 *Screenshot of AMPPS running http://localhost*:
 
-![AMPPS Installation Screenshot](img/ampps.png)
+
 
 *Screenshot of running java Hello*:
 
