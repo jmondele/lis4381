@@ -32,13 +32,13 @@ three parts
 >
 > #### Git commands w/short descriptions:
 
-1. 
-2. 
-3. 
-4. 
-5. 
-6. 
-7. 
+1. git init - Initializes a new Git repository or reinitializes an existing one.
+2. git status - Displays the state of the working directory and the staging area.
+3. git add - Stages changes in the working directory for the next commit.
+4. git commit - Records the staged changes to the repository's history.
+5. git push - Updates the remote repository with local commits.
+6. git pull - Fetches changes from a remote repository and integrates them into the current branch.
+7. git clone - Creates a copy of an existing repository in a new directory.
 
 #### Assignment Screenshots:
 
