@@ -23,8 +23,8 @@ three parts
 * screenshot of AMPPS Installation
 * Git commands with descriptions:
 * Bitbucket repo links
-     a)Assigment
-	 b)Tutorials 
+    a.  Assigment
+    b.  Tutorials 
 	 
 > This is a blockquote.
 >
@@ -32,17 +32,18 @@ three parts
 >
 > #### Git commands w/short descriptions:
 
-1.
-2.
-3.
-4.
-5.
-6.
-7.
+1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
 
 #### Assignment Screenshots:
 
-*Screenshot of AMPPS running http://localhost/phpinfo.php:
+*Screenshot of AMPPS running http://localhost/phpinfo.php*:
+
 ![AMPP Installation Screenshot](img/amppsc.png)
 
 
@@ -52,7 +53,7 @@ three parts
 
 *Screenshot of Android Studio - My First App*:
 
-![Android Studio Installation Screenshot](img/android.png)
+![Android Studio Installation Screenshot](img/androids.png)
 
 
 #### Tutorial Links:
