@@ -9,11 +9,11 @@
 
 ### Assignment 1 Requirements:
 
+three parts 
 
-
-1. screenshot of AMPPS Installation
-2.
-3.
+1. Distributed Version Control with Git and Bitbucket
+2. Installations
+3. Chapter Questions (chs 1,2)
 
 #### README.md file should include the following items:
 
@@ -44,7 +44,7 @@
 
 *Screenshot of AMPPS running http://localhost*:
 
-![AMPPS Installation Screenshot](img/ampps.png)
+
 
 *Screenshot of running java Hello*:
 
