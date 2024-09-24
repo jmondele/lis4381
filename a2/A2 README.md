@@ -17,10 +17,7 @@
 2. Screenshot of running application’s first user interface;
 3. Screenshot of running application’s second user interface;
 	 
-> This is a blockquote.
->
-> This is the second paragraph in the blockquote.
->
+
 
 #### Assignment Screenshots:
 
