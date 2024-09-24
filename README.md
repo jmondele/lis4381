@@ -15,5 +15,9 @@
 * Install Android Studio and Create My first app
 * Screenshots of installations 
 
-2. [A2 README.md](a2/README.md "My A2 README.md file")
+2. [A2 README.md](a2/A2%20README.md "My A2 README.md file")
+
+* Course title, your name, assignment requirements, as per A1;
+* Screenshot of running application’s first user interface;
+* Screenshot of running application’s second user interface;
 
