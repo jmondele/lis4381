@@ -33,8 +33,8 @@
 
 
 
-#### Tutorial Links:
+#### Helper Video:
 
-*Bitbucket Tutorial - Station Locations:*
-[A1 Bitbucket Station Locations Tutorial Link](https://bitbucket.org/jdm19p1/lis4381/src/main/ "Bitbucket Station Locations")
+*Android studio  Tutorial *
+[Android studio  Tutorial](http://www.qcitr.com/vids/LIS4381_A2.mp4 "Android studio  Tutorial")
 
