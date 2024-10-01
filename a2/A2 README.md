@@ -16,6 +16,7 @@
 1. Course title, your name, assignment requirements, as per A1;
 2. Screenshot of running application’s first user interface;
 3. Screenshot of running application’s second user interface;
+4. Screenshot of skill sets
 	 
 
 
@@ -32,19 +33,15 @@
 
 #### Skill Sets:
 <<div class="Skill Set 1">
-    <img src="img/evenorodd.png" height="200" width="200" style="float:left">
+    <img src="img/evenorodd.png" height="80" width="80" style="float:left">
     <p>Skill Set 1</p>
-    <img class="Skill Set 2" src="img/Largestnumber.png"/ height="200" width="200">
+    <img class="Skill Set 2" src="img/Largestnumber.png"/ height="80" width="80">
     <p>Skill Set 2</p>
-    <img src="img/arraysandloops.png"/ height="200" width="200">
+    <img src="img/arraysandloops.png"/ height="80" width="80">
     <p>Skill sets 3</p>
 </div>
 
-[skill Set 1](img/evenorodd.png)
 
-[skill Set 2](img/Largestnumber.png)
-
-[skill Set 3](img/arraysandloops.png)
 
 
 #### Helper Video:

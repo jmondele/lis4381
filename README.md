@@ -20,4 +20,4 @@
 * Course title, your name, assignment requirements, as per A1;
 * Screenshot of running application’s first user interface;
 * Screenshot of running application’s second user interface;
-
+* Scrennshot of skill sets;
