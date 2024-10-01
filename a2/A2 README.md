@@ -46,7 +46,9 @@
         <img src="img/arraysandloops.png" height="100" width="100" />
         <p style="text-align:center;">skill set 3</p>
     </div>
-</div>>
+</div>
+
+
 
 #### Helper Video:
 
