@@ -46,16 +46,7 @@
         <img src="img/arraysandloops.png" height="100" width="100" />
         <p style="text-align:center;">skill set 3</p>
     </div>
-</div>
-<<div class="Skill Set 1">
-    <img src="img/evenorodd.png" height="50" width="50" style="float:right">
-    <p>Skill Set 1</p>
-    <img class="Skill Set 2" src="img/Largestnumber.png"/ height="50" width="50">
-    <p>Skill Set 2</p>
-    <img src="img/arraysandloops.png"/ height="50" width="50">
-    <p>Skill sets 3</p>
-</div>
-
+</div>>
 
 #### Helper Video:
 
