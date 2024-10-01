@@ -23,14 +23,28 @@
 
 *Screenshot of First user interface running *:
 
-![First user interface Screenshot](img/front.png)
+![First user interface Screenshot](img/front2.png)
 
 
 *Screenshot of Second user interface running *:
 
 ![Second user interface Screenshot](img/back.png)
 
+#### Skill Sets:
+<<div class="Skill Set 1">
+    <img src="img/evenorodd.png" height="200" width="200" style="float:left">
+    <p>Skill Set 1</p>
+    <img class="Skill Set 2" src="img/Largestnumber.png"/ height="200" width="200">
+    <p>Skill Set 2</p>
+    <img src="img/arraysandloops.png"/ height="200" width="200">
+    <p>Skill sets 3</p>
+</div>
 
+[skill Set 1](img/evenorodd.png)
+
+[skill Set 2](img/Largestnumber.png)
+
+[skill Set 3](img/arraysandloops.png)
 
 
 #### Helper Video:
