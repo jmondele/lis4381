@@ -29,6 +29,6 @@
 * Screenshot of running application’s processing user input
 * Screenshots of 10 records for each table—use select * from each table
 * Links to the following files:
-     a. a3.mwb
-      b. a3.sql
+1. a3.mwb 
+2. a3.sql
 * Scrennshot of Skill Sets
