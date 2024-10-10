@@ -21,3 +21,14 @@
 * Screenshot of running application’s first user interface
 * Screenshot of running application’s second user interface
 * Scrennshot of skill sets
+
+3. [A3 README.md](a3/A3%20README.md "My A3 README.md file")
+
+* Screenshot of ERD
+* Screenshot of running application’s opening user interface
+* Screenshot of running application’s processing user input
+* Screenshots of 10 records for each table—use select * from each table
+* Links to the following files:
+     a. a3.mwb
+      b. a3.sql
+* Scrennshot of Skill Sets
