@@ -27,8 +27,9 @@
 * Screenshot of ERD
 * Screenshot of running application’s opening user interface
 * Screenshot of running application’s processing user input
-* Screenshots of 10 records for each table—use select * from each table
+* Screenshots of 10 records for each table— use select * from each table
 * Links to the following files:
-1. a3.mwb 
+
+1. a3.mwb
 2. a3.sql
 * Scrennshot of Skill Sets

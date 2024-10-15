@@ -7,29 +7,33 @@
 
 ## JOSE MON
 
-### Assignment 2 Requirements:
+### Assignment 3 Requirements:
 
     Create a Mobile recipe app using Android Studio 
 
 #### README.md file should include the following items:
 
-1. Course title, your name, assignment requirements, as per A1;
-2. Screenshot of running application’s first user interface;
-3. Screenshot of running application’s second user interface;
-4. Screenshot of skill sets;
+1. Screenshot of ERD
+2. Screenshot of running application’s opening user interface
+3. Screenshot of running application’s processing user input
+4.  Screenshots of 10 records for each table— use select * from each table
+5. Links to the following files:
+* a3.mwb
+* a3.sql
+6. Scrennshot of Skill Sets
 	 
 
 
 #### Assignment Screenshots:
 
-*Screenshot of First user interface running *:
+*Screenshot of ERD *:
 
-![First user interface Screenshot](img/front2.png)
+![Screenshot of ERD](sql/ERD.png)
 
 
-*Screenshot of Second user interface running *:
+*Screenshots of 10 records for each table— use select * from each table *:
 
-![Second user interface Screenshot](img/back.png)
+![Screenshots of 10 records for each table— use select * from each tablet](sql/sql.png)
 
 #### Skill Sets:
 
@@ -50,8 +54,9 @@
 
 
 
-#### Helper Video:
+#### Links:
 
-*Android studio Tutorial *
-[Android studio Tutorial](http://www.qcitr.com/vids/LIS4381_A2.mp4 "Android studio Tutorial")
+* SQL Files *
+[A3.mwb file](sql/a3.mwb "ERD Diagram File")
+[A3.sql file](sql/a3.sql "SQL File")
 
