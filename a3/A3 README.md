@@ -38,11 +38,11 @@
 
 *Screenshots of 10 records for petsstore table— use select * from  table *:
 
-![Screenshots of 10 records for petsstore table— use select * from  table](sql/petstore.png.png)
+![Screenshots of 10 records for petsstore table— use select * from  table](sql/petstore.png)
 
 *Screenshots of 10 records for customer table— use select * from  table *:
 
-![Screenshots of 10 records for customer table— use select * from  table ](sql/customer.png.png)
+![Screenshots of 10 records for customer table— use select * from  table ](sql/customer.png)
 
 *Screenshot of running application’s opening user interface *:
 
