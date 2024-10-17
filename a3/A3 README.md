@@ -32,13 +32,17 @@
 ![Screenshot of ERD](sql/ERD.png)
 
 
-*Screenshots of 10 records for each table— use select * from each table *:
+*Screenshots of 10 records for pets table— use select * from  table *:
 
-![Screenshots of 10 records for each table— use select * from each tablet](sql/sql.png)
+![Screenshots of 10 records for pets table— use select * from  table ](sql/sql.png)
 
-![Screenshots of 10 records for each table— use select * from each tablet](sql/petstore.png.png)
+*Screenshots of 10 records for petsstore table— use select * from  table *:
 
-![Screenshots of 10 records for each table— use select * from each tablet](sql/customer.png.png)
+![Screenshots of 10 records for petsstore table— use select * from  table](sql/petstore.png.png)
+
+*Screenshots of 10 records for customer table— use select * from  table *:
+
+![Screenshots of 10 records for customer table— use select * from  table ](sql/customer.png.png)
 
 *Screenshot of running application’s opening user interface *:
 
