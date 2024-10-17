@@ -38,11 +38,11 @@
 
 *Screenshot of running application’s opening user interface *:
 
-![Screenshot of running application’s opening user interface ]()
+![Screenshot of running application’s opening user interface ](img/opening.png)
 
 *Screenshot of running application’s processing user input *:
 
-![Screenshot of running application’s processing user input ]()
+![Screenshot of running application’s processing user input ](img/processing.png)
 
 #### Skill Sets:
 
