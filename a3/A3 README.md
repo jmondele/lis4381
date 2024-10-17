@@ -36,6 +36,10 @@
 
 ![Screenshots of 10 records for each table— use select * from each tablet](sql/sql.png)
 
+![Screenshots of 10 records for each table— use select * from each tablet](sql/petstore.png.png)
+
+![Screenshots of 10 records for each table— use select * from each tablet](sql/customer.png.png)
+
 *Screenshot of running application’s opening user interface *:
 
 ![Screenshot of running application’s opening user interface ](img/opening.png)
