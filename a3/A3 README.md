@@ -17,10 +17,11 @@
 2. Screenshot of running application’s opening user interface
 3. Screenshot of running application’s processing user input
 4.  Screenshots of 10 records for each table— use select * from each table
+5. Scrennshot of Skill Sets
 5. Links to the following files:
 * a3.mwb
 * a3.sql
-6. Scrennshot of Skill Sets
+
 	 
 
 
@@ -35,20 +36,28 @@
 
 ![Screenshots of 10 records for each table— use select * from each tablet](sql/sql.png)
 
+*Screenshot of running application’s opening user interface *:
+
+![Screenshot of running application’s opening user interface ]()
+
+*Screenshot of running application’s processing user input *:
+
+![Screenshot of running application’s processing user input ]()
+
 #### Skill Sets:
 
-<div class=" Skill set 1">
+<div class=" Skill set 4">
     <div style="float:left;margin-right:5px;">
-        <img src="img/evenorodd.png" height="100" width="100"  />
-        <p style="text-align:center;">skill set 1</p>
+        <img src="img/SS4.png" height="100" width="100"  />
+        <p style="text-align:center;">skill set 4</p>
     </div>
     <div style="float:left;margin-right:5px;">
-        <img class="skill Set 2" src="img/Largestnumber.png" height="100" width="100" />
-        <p style="text-align:center;">skill set 2</p>
+        <img class="skill Set 5" src="img/SS5.png" height="100" width="100" />
+        <p style="text-align:center;">skill set 5</p>
     </div>
     <div style="float:left;margin-right:5px;">
-        <img src="img/arraysandloops.png" height="100" width="100" />
-        <p style="text-align:center;">skill set 3</p>
+        <img src="img/SS6.png" height="100" width="100" />
+        <p style="text-align:center;">skill set 6</p>
     </div>
 </div>
 
