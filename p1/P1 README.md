@@ -30,6 +30,7 @@
     <td><img src="img/f1p13.png" alt="Alt text" /></td>
     <td><img src="img/f2p13.png" alt="Alt text" /></td>
   </tr>
+  </table>
 
 #### Skill Sets:
 
