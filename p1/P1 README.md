@@ -25,11 +25,19 @@
 
 *Screenshot of running application’s opening user interface *:
 
-![Screenshot of running application’s opening user interface ](img/f1p1.png)
 
+<div class=" Screenshot of running application’s opening user interface">
+    <div style="float:left;margin-right:5px;">
+        <img src="img/f1p1.png" height="100" width="100"  />
+        <p style="text-align:center;">skill set 7</p>
+    </div>
 *Screenshot of running application’s processing user input *:
 
-![Screenshot of running application’s processing user input ](img/f2p1.png)
+<div class=" Screenshot of running application’s processing user input">
+    <div style="float:left;margin-right:5px;">
+        <img src="img/f2p1.png" height="100" width="100"  />
+        <p style="text-align:center;">skill set 7</p>
+    </div>
 
 #### Skill Sets:
 
