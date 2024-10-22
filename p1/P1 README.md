@@ -35,15 +35,15 @@
 
 <div class=" Skill set 7">
     <div style="float:left;margin-right:5px;">
-        <img src="img/SS4.png" height="100" width="100"  />
+        <img src="img/ss7.png" height="100" width="100"  />
         <p style="text-align:center;">skill set 7</p>
     </div>
     <div style="float:left;margin-right:5px;">
-        <img class="skill Set 8" src="img/SS5.png" height="100" width="100" />
+        <img class="skill Set 8" src="img/ss8.png" height="100" width="100" />
         <p style="text-align:center;">skill set 8</p>
     </div>
     <div style="float:left;margin-right:5px;">
-        <img src="img/SS6.png" height="100" width="100" />
+        <img src="img/ss9.png" height="100" width="100" />
         <p style="text-align:center;">skill set 9</p>
     </div>
 </div>
