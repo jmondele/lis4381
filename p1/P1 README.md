@@ -18,7 +18,9 @@
 3. Scrennshot of skill sets
 
 #### Assignment Screenshots:
+*Screenshot of running application’s opening user interface *:
 
+*Screenshot of running application’s processing user input *:
     <table>
   <tr>
     <th>Screenshot of running application’s opening user interface</th>
