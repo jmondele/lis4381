@@ -10,34 +10,34 @@
 
 1. [A1 README.md](a1/A1%20README.md "My A1 README.md file")
 
-*    Install AMPSS
-*    Install JDK
-*    Install Android Studio and Create My first app
-*    Screenshots of installations 
+   *    Install AMPSS
+   *    Install JDK
+   *    Install Android Studio and Create My first app
+   *    Screenshots of installations 
 
 2. [A2 README.md](a2/A2%20README.md "My A2 README.md file")
 
-*    Course title, your name, assignment requirements, as per A1
-*    Screenshot of running application’s first user interface
-*    Screenshot of running application’s second user interface
-*    Scrennshot of skill sets
+   *    Course title, your name, assignment requirements, as per A1
+   *    Screenshot of running application’s first user interface
+   *    Screenshot of running application’s second user interface
+   *    Scrennshot of skill sets
 
 3. [A3 README.md](a3/A3%20README.md "My A3 README.md file")
 
-*    Screenshot of ERD
-*    Screenshot of running application’s opening user interface
-*    Screenshot of running application’s processing user input
-*    Screenshots of 10 records for each table— use select * from each table
-*    Scrennshot of Skill Sets
-*    Links to the following files:
+   *    Screenshot of ERD
+   *    Screenshot of running application’s opening user interface
+   *    Screenshot of running application’s processing user input
+   *    Screenshots of 10 records for each table— use select * from each table
+   *    Scrennshot of Skill Sets
+   *    Links to the following files:
 
       1. a3.mwb
       2. a3.sql
 
 4. [P1 README.md](p1/P1%20README.md "My P1 README.md file")
 
-*    Course title, your name, assignment requirements, as per A1
-*    Screenshot of running application’s first user interface
-*    Screenshot of running application’s second user interface
-*    Scrennshot of skill sets
+   *    Course title, your name, assignment requirements, as per A1
+   *    Screenshot of running application’s first user interface
+   *    Screenshot of running application’s second user interface
+   *    Scrennshot of skill sets
 

@@ -28,15 +28,15 @@
 
 <div class=" Screenshot of running application’s opening user interface">
     <div style="float:left;margin-right:5px;">
-        <img src="img/f1p1.png" height="100" width="100"  />
-        <p style="text-align:center;">skill set 7</p>
+        <img src="img/f1p1.png" height="50" width="50"  />
+        <p style="text-align:center;">Screenshot of running application’s opening user interface</p>
     </div>
 *Screenshot of running application’s processing user input *:
 
 <div class=" Screenshot of running application’s processing user input">
     <div style="float:left;margin-right:5px;">
-        <img src="img/f2p1.png" height="100" width="100"  />
-        <p style="text-align:center;">skill set 7</p>
+        <img src="img/f2p1.png" height="50" width="50"  />
+        <p style="text-align:center;">Screenshot of running application’s processing user input</p>
     </div>
 
 #### Skill Sets:
