@@ -17,12 +17,7 @@
 2. Screenshot of running application’s second user interface
 3. Scrennshot of skill sets
 
-	 
-
-
 #### Assignment Screenshots:
-
-
 
     <table>
   <tr>
@@ -33,7 +28,6 @@
     <td><img src="img/f1p13.png" alt="Alt text" /></td>
     <td><img src="img/f2p13.png" alt="Alt text" /></td>
   </tr>
-
 
 #### Skill Sets:
 
