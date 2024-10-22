@@ -33,3 +33,11 @@
 1. a3.mwb
 2. a3.sql
 * Scrennshot of Skill Sets
+
+4. [P1 README.md](p1/P1%20README.md "My P1 README.md file")
+
+* Course title, your name, assignment requirements, as per A1
+* Screenshot of running application’s first user interface
+* Screenshot of running application’s second user interface
+* Scrennshot of skill sets
+

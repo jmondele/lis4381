@@ -1,0 +1,56 @@
+> **NOTE:** This README.md file should be placed at the **root of each of your repos directories.**
+>
+>Also, this file **must** use Markdown syntax, and provide project documentation as per below--otherwise, points **will** be deducted.
+>
+
+# LIS4381
+
+## JOSE MON
+
+### Project 1 Requirements:
+
+    Create a Mobile Business Card app using Android Studio
+
+#### README.md file should include the following items:
+
+1. Screenshot of running application’s first user interface
+2. Screenshot of running application’s second user interface
+3. Scrennshot of skill sets
+
+	 
+
+
+#### Assignment Screenshots:
+
+
+*Screenshot of running application’s opening user interface *:
+
+![Screenshot of running application’s opening user interface ](img/f1p1.png)
+
+*Screenshot of running application’s processing user input *:
+
+![Screenshot of running application’s processing user input ](img/f2p1.png)
+
+#### Skill Sets:
+
+<div class=" Skill set 7">
+    <div style="float:left;margin-right:5px;">
+        <img src="img/SS4.png" height="100" width="100"  />
+        <p style="text-align:center;">skill set 7</p>
+    </div>
+    <div style="float:left;margin-right:5px;">
+        <img class="skill Set 8" src="img/SS5.png" height="100" width="100" />
+        <p style="text-align:center;">skill set 8</p>
+    </div>
+    <div style="float:left;margin-right:5px;">
+        <img src="img/SS6.png" height="100" width="100" />
+        <p style="text-align:center;">skill set 9</p>
+    </div>
+</div>
+
+
+
+#### Links:
+
+
+
