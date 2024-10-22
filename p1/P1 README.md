@@ -28,14 +28,14 @@
 
 <div class=" Screenshot of running application’s opening user interface">
     <div style="float:left;margin-right:5px;">
-        <img src="img/f1p12.png" height="50" width="50"  />
+        <img src="img/f1p13.png" height="50" width="50"  />
         <p style="text-align:center;"></p>
     </div>
 *Screenshot of running application’s processing user input *:
 
 <div class=" Screenshot of running application’s processing user input">
     <div style="float:left;margin-right:5px;">
-        <img src="img/f2p12.png" height="50" width="50"  />
+        <img src="img/f2p13.png" height="50" width="50"  />
         <p style="text-align:center;"></p>
     </div>
 
