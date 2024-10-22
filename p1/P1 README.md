@@ -31,6 +31,15 @@
         <img src="img/f1p13.png" height="50" width="50"  />
         <p style="text-align:center;"></p>
     </div>
+    <table>
+  <tr>
+    <th>Column 1</th>
+    <th>Column 2</th>
+  </tr>
+  <tr>
+    <td><img src="img/f1p13.png" alt="Alt text" /></td>
+    <td><img src="img/f2p13.png" alt="Alt text" /></td>
+  </tr>
 *Screenshot of running application’s processing user input *:
 
 <div class=" Screenshot of running application’s processing user input">
