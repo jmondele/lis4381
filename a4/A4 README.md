@@ -49,20 +49,18 @@
 
 #### Skill Sets:
 
-<div class=" Skill set 4">
-    <div style="float:left;margin-right:5px;">
-        <img src="img/SS4.png" height="100" width="100"  />
-        <p style="text-align:center;">skill set 4</p>
-    </div>
-    <div style="float:left;margin-right:5px;">
-        <img class="skill Set 5" src="img/SS5.png" height="100" width="100" />
-        <p style="text-align:center;">skill set 5</p>
-    </div>
-    <div style="float:left;margin-right:5px;">
-        <img src="img/SS6.png" height="100" width="100" />
-        <p style="text-align:center;">skill set 6</p>
-    </div>
-</div>
+<table>
+  <tr>
+    <th>Skill Set 10</th>
+    <th>Skill Set 11</th>
+    <th>Skill Set 12</th>
+  </tr>
+  <tr>
+    <td><img src="img/ss11.png" alt="Alt text" /></td>
+    <td><img src="img/ss11.png" alt="Alt text" /></td>
+    <td><img src="img/ss12.png" alt="Alt text" /></td>
+  </tr>
+  </table>
 
 
 
