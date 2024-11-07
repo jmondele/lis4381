@@ -26,7 +26,7 @@
   <tr>
     <th>Lis4381 Portal (main page)</th>
     <th>Failed Validation</th>
-    <th>SPassed Validation</th>
+    <th>Passed Validation</th>
   </tr>
   <tr>
     <td><img src="img/main.png" alt="Alt text" /></td>
@@ -44,7 +44,7 @@
     <th>Skill Set 12</th>
   </tr>
   <tr>
-    <td><img src="img/ss11.png" alt="Alt text" /></td>
+    <td><img src="img/ss10.png" alt="Alt text" /></td>
     <td><img src="img/ss11.png" alt="Alt text" /></td>
     <td><img src="img/ss12.png" alt="Alt text" /></td>
   </tr>
