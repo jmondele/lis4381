@@ -22,30 +22,18 @@
 
 #### Assignment Screenshots:
 
-*Screenshot of ERD *:
+*Lis4381 Portal (main page) *:
 
-![Screenshot of ERD](sql/ERD.png)
+![is4381 Portal (main page)D](img/main.png)
 
 
-*Screenshots of 10 records for pets table— use select * from  table *:
+*Failed Validation *:
 
-![Screenshots of 10 records for pets table— use select * from  table ](sql/sql.png)
+![Failed Validation ](img/fval.png)
 
-*Screenshots of 10 records for petsstore table— use select * from  table *:
+*Passed Validation*:
 
-![Screenshots of 10 records for petsstore table— use select * from  table](sql/petstore.png)
-
-*Screenshots of 10 records for customer table— use select * from  table *:
-
-![Screenshots of 10 records for customer table— use select * from  table ](sql/customer.png)
-
-*Screenshot of running application’s opening user interface *:
-
-![Screenshot of running application’s opening user interface ](img/opening.png)
-
-*Screenshot of running application’s processing user input *:
-
-![Screenshot of running application’s processing user input ](img/processing.png)
+![Passed Validation](img/pval.png)
 
 #### Skill Sets:
 
@@ -66,7 +54,5 @@
 
 #### Links:
 
-* SQL Files *
-[A3.mwb file](sql/a3.mwb "ERD Diagram File")
-[A3.sql file](sql/a3.sql "SQL File")
+[local lis4381 web app:](http://localhost/repos/lis4381/index.php "Web app")
 
