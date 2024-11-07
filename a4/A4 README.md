@@ -22,18 +22,18 @@
 
 #### Assignment Screenshots:
 
-*Lis4381 Portal (main page) *:
-
-![is4381 Portal (main page)D](img/main.png)
-
-
-*Failed Validation *:
-
-![Failed Validation ](img/fval.png)
-
-*Passed Validation*:
-
-![Passed Validation](img/pval.png)
+<table>
+  <tr>
+    <th>Lis4381 Portal (main page)</th>
+    <th>Failed Validation</th>
+    <th>SPassed Validation</th>
+  </tr>
+  <tr>
+    <td><img src="img/main.png" alt="Alt text" /></td>
+    <td><img src="img/fval.png" alt="Alt text" /></td>
+    <td><img src="img/pval.png" alt="Alt text" /></td>
+  </tr>
+  </table>
 
 #### Skill Sets:
 
