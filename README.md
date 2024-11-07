@@ -41,7 +41,7 @@
     -    Screenshot of running application’s second user interface
     -    Scrennshot of skill sets
 
-5. [A4 README.md](A4/A4%20README.md "My A4 README.md file")
+5. [A4 README.md](a4/A4%20README.md "My A4 README.md file")
 
     -    Course title, your name, assignment requirements, as per A1
     -    Screenshots as per below examples;
