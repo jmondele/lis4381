@@ -1,82 +1,309 @@
-<?php
-//https://datatables.net/examples/basic_init/table_sorting.html
-//database connection code goes here...
-?>
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 	<meta http-equiv="X-UA-Compatible" content="IE=edge">
 	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="My online portfolio that illustrates skills acquired while working through various project requirements.">
-	<meta name="author" content="Mark K. Jowett, Ph.D.">
+	<meta name="description" content="Assigment 4">
+	<meta name="author" content="Jose Mon">
 	<link rel="icon" href="favicon.ico">
 
-		<title>CRSXXXX - AssignmentX</title>
+	<title>lis4381 - Assignment4</title>
 		<?php include_once("../css/include_css.php"); ?>
 </head>
 <body>
 
 	<?php include_once("../global/nav.php"); ?>
-	
-	<div class="container-fluid">
-		 <div class="starter-template">
-						<div class="page-header">
-							<?php include_once("global/header.php"); ?>	
-						</div>
 
-						<h2>Pet Stores</h2>
+	<div class="container">
+		<div class="starter-template">
+					<div class="page-header">
+						<?php include_once("global/header.php"); ?>	
+					</div>
 
-<a href="add_petstore.php">Add Pet Store</a>
-<br />
+					<h2>Pet Stores</h2>
 
- <div class="table-responsive">
-	 <table id="myTable" class="table table-striped table-condensed" >
+						<form id="add_store_form" method="post" class="form-horizontal" action="#">
+								<div class="form-group">
+										<label class="col-sm-4 control-label">Name:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="30" name="name" />
+										</div>
+								</div>
 
-		 <!-- Code displaying PetStore data with Edit/Delete buttons goes here // -->
+								<div class="form-group">
+										<label class="col-sm-4 control-label">Street:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="30" name="Street" />
+										</div>
+								</div>
 
-	 </table>
- </div> <!-- end table-responsive -->
- 	
-				<?php include_once "global/footer.php"; ?>	
+								<div class="form-group">
+										<label class="col-sm-4 control-label">City:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="30" name="city" />
+										</div>
+								</div>
 
-			</div> <!-- end starter-template -->
-  </div> <!-- end container -->
+								<div class="form-group">
+										<label class="col-sm-4 control-label">State:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="2" name="State" />
+										</div>
+								</div>
+								
+
+								<div class="form-group">
+										<label class="col-sm-4 control-label">Zip:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" name="Zip" />
+										</div>
+								</div>
+								<div class="form-group">
+										<label class="col-sm-4 control-label">Phone:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="10" name="Phone" />
+										</div>
+								</div>
+
+								<div class="form-group">
+										<label class="col-sm-4 control-label">Email:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="100" name="Email" />
+										</div>
+								</div>
+
+								<div class="form-group">
+										<label class="col-sm-4 control-label">URL:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="100" name="URL" />
+										</div>
+								</div>
+
+								<div class="form-group">
+										<label class="col-sm-4 control-label">YTD Sales:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="10" name="ytdsales" />
+										</div>
+								</div>
+								<div class="form-group">
+										<label class="col-sm-4 control-label">Notes:</label>
+										<div class="col-sm-4">
+												<input type="text" class="form-control" maxlenght="255" name="Notes" />
+										</div>
+								</div>
+
+								<div class="form-group">
+									<div class="col-sm-6 col-sm-offset-3">
+									<button type="submit" class="btn btn-primary" name="add" value="Add">Add</button>
+										</div>
+								</div>
+						</form>
+
+			<?php include_once "global/footer.php"; ?>
+			
+		</div> <!-- end starter-template -->
+ </div> <!-- end container -->
 
 	<!-- Bootstrap JavaScript
 	================================================== -->
 	<!-- Placed at end of document so pages load faster -->
-				<?php include_once("../js/include_js.php"); ?>
+			<?php include_once("../js/include_js.php"); ?>
 
-		<script type="text/javascript">
-	 $(document).ready(function(){
-		 $('#myTable').DataTable({
-				 responsive: true,				 
-				 //https://datatables.net/reference/option/lengthMenu
-				 //1st inner array: number of actual records displayed
-				 //2nd inner array: number listed in the drop-down menu
-				 //Note: -1 is used to disable pagination (i.e., display all rows), use with "All"
-				 //Note: pageLength property automatically set to first value given in array: here, 10
-				 "lengthMenu": [ [10, 25, 50, -1], [10, 25, 50, "All"] ],
-	 //permit sorting (i.e., no sorting on last two columns: delete and edit)
-    "columns":
-		[
-      null,
-      null,
-		null,
-		null,
-		null,
-		null,
-		null,
-		null,
-		null,
-		null,
-     { "orderable": false },
-     { "orderable": false }			
-    ]
-		 });
+<script type="text/javascript">
+ //See Regular Expressions: http://www.qcitr.com/usefullinks.htm#lesson7
+ $(document).ready(function() {
+
+	$('#add_store_form').formValidation({
+			message: 'This value is not valid',
+			icon: {
+					valid: 'fa fa-check',
+					invalid: 'fa fa-times',
+					validating: 'fa fa-refresh'
+			},
+			fields: {
+					name: {
+							validators: {
+									notEmpty: {
+									 message: 'Name required'
+									},
+									stringLength: {
+											min: 1,
+											max: 30,
+									 message: 'Name no more than 30 characters'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^[\w\-\s]+$/,
+										message: 'Name can only contain letters, numbers, hyphens, and underscore'
+									},									
+							},
+					},
+
+					Street: {
+							validators: {
+									notEmpty: {
+											message: 'Street required'
+									},
+									stringLength: {
+											min: 1,
+											max: 30,
+											message: 'Street no more than 30 characters'
+									},
+									regexp: {
+										//street: only letters, numbers, commas, hyphens, space character, and periods
+										regexp: /^[a-zA-Z0-9,\-\s\.]+$/,		
+									message: 'Street can only contain letters, numbers, commas, hyphens, or periods'
+									},									
+							},
+					},
+					
+					city: {
+							validators: {
+									notEmpty: {
+									 message: 'City required'
+									},
+									stringLength: {
+											min: 1,
+											max: 30,
+									 message: 'City no more than 30 characters'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^[a-zA-Z0-9,\-\s\.]+$/,
+										message: 'City can only contain letters, numbers, hyphens, and space character (29 palms)'
+									},									
+							},
+					},
+
+					State: {
+							validators: {
+									notEmpty: {
+									 message: 'State required'
+									},
+									stringLength: {
+											min: 2,
+											max: 2,
+									 message: 'State must be two characters'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^[a-zA-Z]+$/,
+										message: 'State can only contain letters'
+									},									
+							},
+					},
+
+					Zip: {
+							validators: {
+									notEmpty: {
+									 message: 'Zip required, only numbers'
+									},
+									stringLength: {
+											min: 5,
+											max: 9,
+									 message: 'Zip must be 5, and no more than 9 digits'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^[0-9]+$/,
+										message: 'Zip can only contain numbers'
+									},									
+							},
+					},
+
+					Phone: {
+							validators: {
+									notEmpty: {
+									 message: 'Phone required, including area code, only numbers'
+									},
+									stringLength: {
+											min: 10,
+											max: 10,
+									 message: 'Phone must be 10 digits'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^[0-9]+$/,
+										message: 'Phone can only contain numbers'
+									},									
+							},
+					},
+
+					Email: {
+							validators: {
+									notEmpty: {
+									 message: 'Email address is required'
+									},
+									stringLength: {
+											min: 1,
+											max: 100,
+									 message: 'Email no more than 100 characters'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^([a-z0-9_\.-]+)@([\da-z\.-]+)\.([a-z\.]{2,6})$/,
+										message: 'Name include valid email'
+									},									
+							},
+					},
+
+					URL: {
+							validators: {
+									notEmpty: {
+									 message: 'URL required'
+									},
+									stringLength: {
+											min: 1,
+											max: 100,
+									 message: 'URL no more than 30 characters'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^(https?:\/\/)?([a-zA-Z0-9.-]+(\.[a-zA-Z]{2,}))([\/\w .-]*)*\/?$/,
+										message: 'Must include valid URL'
+									},									
+							},
+					},
+
+					ytdsales: {
+							validators: {
+									notEmpty: {
+									 message: 'YTD Sales is required'
+									},
+									stringLength: {
+											min: 1,
+											max: 11,
+									 message: 'YTD sales can be no more than 10 digits, including decimal points'
+									},
+									regexp: {
+										//alphanumeric, hyphens, underscores, and spaces
+										//regexp: /^[a-zA-Z0-9\-_\s]+$/,										
+										//similar to: (though, \w supports other Unicode characters)
+											regexp: /^[0-9\.]+$/,
+										message: 'YTD sales can only contain numbers and decimal points'
+									},									
+							},
+					},	
+			
+			}
+	});
 });
-	</script>
+</script>
 
 </body>
 </html>
