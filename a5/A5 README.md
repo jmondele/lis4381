@@ -7,7 +7,7 @@
 
 ## JOSE MON
 
-### Assignment 3 Requirements:
+### Assignment 5 Requirements:
 
     Create a LIS4381 Portal 
 
@@ -22,18 +22,22 @@
 
 #### Assignment Screenshots:
 
-<table>
-  <tr>
-    <th>Lis4381 Portal (main page)</th>
-    <th>Failed Validation</th>
-    <th>Passed Validation</th>
-  </tr>
-  <tr>
-    <td><img src="img/main.png" alt="Alt text" /></td>
-    <td><img src="img/fval.png" alt="Alt text" /></td>
-    <td><img src="img/pval.png" alt="Alt text" /></td>
-  </tr>
-  </table>
+
+<div class=" Index(php)">
+    <div style="float:left;margin-right:5px;">
+        <img src="img/indexphpm.png" height="100" width="100"  />
+        <p style="text-align:center;">Index(php)</p>
+    </div>
+    <div style="float:left;margin-right:5px;">
+        <img class="skill Set 5" src="img/addpetprofa.png" height="100" width="100" />
+        <p style="text-align:center;">add_petstore_proccess(Failed Validation)</p>
+    </div>
+    <div style="float:left;margin-right:5px;">
+        <img src="img/proccespassedval.png" height="100" width="100" />
+        <p style="text-align:center;">Passed Validation</p>
+    </div>
+</div>
+
 
 #### Skill Sets:
 
@@ -56,7 +60,7 @@
     <td><img src="img/ss144.png" alt="Alt text" /></td>
   </tr>
   </table>
-  
+
    <table>
   <tr>
     <th>Simple Calculator (index.php)</th>
