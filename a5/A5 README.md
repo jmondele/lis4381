@@ -60,8 +60,8 @@
     <th>Simple Calculator (process_functions.php)</th>
   </tr>
   <tr>
-    <td><img src="img/ss143.png" alt="Alt text" /></td>
-    <td><img src="img/ss144.png" alt="Alt text" /></td>
+    <td><img src="img/ss141.png" alt="Alt text" /></td>
+    <td><img src="img/ss142.png" alt="Alt text" /></td>
   </tr>
   </table>
 
