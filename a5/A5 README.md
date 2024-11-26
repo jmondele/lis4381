@@ -29,6 +29,10 @@
         <p style="text-align:center;">Index(php)</p>
     </div>
     <div style="float:left;margin-right:5px;">
+        <img src="img/validtable.png" height="100" width="100" />
+        <p style="text-align:center;">add petstore table</p>
+    </div>
+    <div style="float:left;margin-right:5px;">
         <img class="skill Set 5" src="img/addpetprofa.png" height="100" width="100" />
         <p style="text-align:center;">add_petstore_proccess(Failed Validation)</p>
     </div>
