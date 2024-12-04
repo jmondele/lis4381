@@ -52,54 +52,6 @@
 
 
 
-#### Skill Sets:
-
-<table>
-  <tr>
-    <th>Skill Set 13</th>
-  </tr>
-  <tr>
-    <td><img src="img/ss13.png" alt="Alt text" /></td>
-  </tr>
-  </table>
- 
-  <table>
-  <tr>
-    <th>Simple Calculator (index.php)</th>
-    <th>Simple Calculator (process_functions.php)</th>
-  </tr>
-  <tr>
-    <td><img src="img/ss141.png" alt="Alt text" /></td>
-    <td><img src="img/ss142.png" alt="Alt text" /></td>
-  </tr>
-  </table>
-
-   <table>
-  <tr>
-    <th>Simple Calculator (index.php)</th>
-    <th>Simple Calculator (process_functions.php)</th>
-  </tr>
-  <tr>
-    <td><img src="img/ss143.png" alt="Alt text" /></td>
-    <td><img src="img/ss144.png" alt="Alt text" /></td>
-  </tr>
-  </table>
-  
-  <table>
-  <tr>
-    <th>Write/Read File (index.php)</th>
-    <th>Write/Read File (process.php)</th>
-  
-  </tr>
-  <tr>
-    <td><img src="img/ss151.png" alt="Alt text" /></td>
-    <td><img src="img/ss152.png" alt="Alt text" /></td>
-   
-  </tr>
-  </table>
-
-
-
 #### Links:
 
 [local lis4381 web app:](http://localhost/repos/lis4381/index.php "Web app")
