@@ -53,7 +53,7 @@
     -    Screenshots as per below examples;
     -    Link to local lis4381 web app
 
-7. [P2 README.md](P2/P2%20README.md "My P2 README.md file")
+7. [P2 README.md](p2/P2%20README.md "My P2 README.md file")
 
     -    Course title, your name, assignment requirements, as per A1
     -    Screenshots 
