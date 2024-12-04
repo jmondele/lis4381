@@ -26,7 +26,7 @@
 <div class="Index(php)">
     <div style="float:left;margin-right:5px;">
         <img src="img/MAIN.png" height="100" width="100" />
-        <p style="text-align: justify; font-size:18px;"><strong>MAIN</strong>(Home Page)</p>
+        <p style="text-align: right; font-size:18px;"><strong>MAIN</strong>(Home Page)</p>
     </div>
     <div style="float:left;margin-right:5px;">
         <img src="img/indexphp.png" height="100" width="100" />
